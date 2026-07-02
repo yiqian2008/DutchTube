@@ -18,63 +18,13 @@ MODEL = "base"   # 想更快用 "tiny"，想更准用 "small"
 SUBTITLE_DELAY = 0.8  # 字幕整体延后秒数；如果字幕还是太快，改成 1.2；如果太慢，改成 0.3
 
 # 你可以慢慢往这里加 NT2 高频词/词组
-VOCAB = {
-    # phrases
-    "rekening houden met": "take into account",
-    "in de gaten houden": "keep an eye on",
-    "met name": "especially",
-    "op het gebied van": "in the field of",
-    "ten opzichte van": "compared with",
-    "afhankelijk van": "depending on",
-    "aan de hand van": "based on / using",
-    "tot zijn beschikking": "at one's disposal",
-    "van toepassing": "applicable",
-    "te maken hebben met": "to have to do with",
-    "er sprake van": "there is / there are",
-    "in aanmerking komen": "to be eligible",
-    "ter beschikking stellen": "to make available",
-    "op de hoogte zijn": "to be aware / informed",
-    "het gevolg van": "the result of",
-    "een rol spelen": "to play a role",
+DICT_PATH = BASE / "dutch_dictionary.json"
 
-    # words
-    "verstandig": "sensible / wise",
-    "keuze": "choice",
-    "garantie": "warranty",
-    "onderhoud": "maintenance",
-    "trekkracht": "pulling power",
-    "terugschakelen": "to shift down",
-    "schakelen": "to shift gears",
-    "versnelling": "gear",
-    "dealer": "dealer",
-    "proefrit": "test drive",
-    "voertuig": "vehicle",
-    "benzine": "petrol",
-    "hybride": "hybrid",
-    "verzekering": "insurance",
-    "belasting": "tax",
-    "werkgever": "employer",
-    "werknemer": "employee",
-    "inkomen": "income",
-    "uitkering": "benefit / allowance",
-    "gemeente": "municipality",
-    "overheid": "government",
-    "aanvraag": "application / request",
-    "afspraak": "appointment",
-    "duurzaam": "sustainable",
-    "ontwikkeling": "development",
-    "onderzoek": "research",
-    "maatregel": "measure",
-    "veiligheid": "safety",
-    "gezondheid": "health",
-    "omgeving": "environment / surroundings",
-    "mogelijk": "possible",
-    "waarschijnlijk": "probably / likely",
-    "gemiddeld": "average",
-    "verschil": "difference",
-    "voordeel": "advantage",
-    "nadeel": "disadvantage",
-}
+if DICT_PATH.exists():
+    VOCAB = json.loads(DICT_PATH.read_text(encoding="utf-8"))
+else:
+    VOCAB = {}
+    print("警告：找不到 dutch_dictionary.json，词典功能暂时关闭。")
 
 
 def safe_name(name: str) -> str:
@@ -245,9 +195,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
     lines = [header]
 
-    for seg in segments:
+    for i, seg in enumerate(segments):
         start_sec = max(0, seg["start"] + SUBTITLE_DELAY)
-        end_sec = max(start_sec + 0.25, seg["end"] + SUBTITLE_DELAY)
+
+        # 关键修复：
+        # 字幕不能超过下一句开始时间，否则停顿处会显得字幕“跑太快”
+        raw_end = seg["end"] + SUBTITLE_DELAY
+        if i + 1 < len(segments):
+            next_start = segments[i + 1]["start"] + SUBTITLE_DELAY
+            end_sec = min(raw_end, next_start - 0.05)
+        else:
+            end_sec = raw_end
+
+        end_sec = max(start_sec + 0.25, end_sec)
+
         start = ass_time(start_sec)
         end = ass_time(end_sec)
         text = ass_escape(wrap_text(seg["text"]))
@@ -264,7 +225,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
     ass_path.write_text("".join(lines), encoding="utf-8-sig")
     return ass_path
-
 
 def render_learning_video(folder: Path):
     check_ffmpeg()
@@ -397,6 +357,8 @@ def delete_video():
 
 
 def main():
+    print(f"词典已加载：{len(VOCAB)} 个词条")
+    
     while True:
         print("\n==============================")
         print(" DutchTube MP4 学习版")

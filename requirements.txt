@@ -1,0 +1,3 @@
+openai-whisper
+yt-dlp
+ffmpeg-python       git add requirements.txt build_dictionary.py dutch_dictionary.json DutchTube_MP4_v2.py
