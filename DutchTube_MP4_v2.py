@@ -155,16 +155,39 @@ def wrap_text(text: str, max_len: int = 42) -> str:
     return "\\N".join(lines[:2])  # 字幕最多两行
 
 
-def find_vocab(text: str, max_items: int = 3):
+def normalize_dutch_word(word: str) -> str:
+    word = word.lower().strip(".,!?;:()[]{}\"'“”‘’")
+
+    endings = ["heden", "eren", "ende", "ten", "den", "te", "de", "en", "s"]
+    for ending in endings:
+        if word.endswith(ending) and len(word) > len(ending) + 3:
+            return word[:-len(ending)]
+
+    return word
+
+
+def find_vocab(text: str, max_items: int = 5):
     lower = text.lower()
     found = []
 
-    # phrase first: longer expressions first
+    # 1. 先匹配完整词组
     for key in sorted(VOCAB.keys(), key=len, reverse=True):
-        if key.lower() in lower:
+        if " " in key and key.lower() in lower:
             found.append((key, VOCAB[key]))
 
-    # remove duplicates
+    # 2. 再匹配单词 + 简单词形还原
+    words = re.findall(r"\b[a-zA-ZÀ-ÿ]+\b", lower)
+
+    for w in words:
+        norm = normalize_dutch_word(w)
+
+        for key, value in VOCAB.items():
+            key_norm = normalize_dutch_word(key)
+
+            if w == key.lower() or norm == key_norm:
+                found.append((key, value))
+
+    # 去重
     unique = []
     seen = set()
     for k, v in found:
@@ -358,7 +381,7 @@ def delete_video():
 
 def main():
     print(f"词典已加载：{len(VOCAB)} 个词条")
-    
+
     while True:
         print("\n==============================")
         print(" DutchTube MP4 学习版")
