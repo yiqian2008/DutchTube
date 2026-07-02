@@ -4,6 +4,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+import spacy
 
 # =========================
 # DutchTube MP4 多视频版
@@ -15,6 +16,9 @@ VIDEOS = BASE / "videos"
 VIDEOS.mkdir(exist_ok=True)
 
 MODEL = "base"   # 想更快用 "tiny"，想更准用 "small"
+NLP = spacy.load("nl_core_news_sm")
+print("✓ 荷兰语模型已加载")
+
 SUBTITLE_DELAY = 0.8  # 字幕整体延后秒数；如果字幕还是太快，改成 1.2；如果太慢，改成 0.3
 
 # 你可以慢慢往这里加 NT2 高频词/词组
@@ -71,6 +75,7 @@ def download_video(url: str, folder: Path):
 def transcribe_video(folder: Path):
     print("\nWhisper 正在生成字幕。CPU 会慢一点，别关窗口...")
     import whisper
+    import spacy
 
     model = whisper.load_model(MODEL)
     result = model.transcribe(str(folder / "video.mp4"), language="nl", fp16=False)
@@ -156,47 +161,59 @@ def wrap_text(text: str, max_len: int = 42) -> str:
 
 
 def normalize_dutch_word(word: str) -> str:
-    word = word.lower().strip(".,!?;:()[]{}\"'“”‘’")
+    """
+    使用 spaCy 做荷兰语词形还原
+    """
 
-    endings = ["heden", "eren", "ende", "ten", "den", "te", "de", "en", "s"]
-    for ending in endings:
-        if word.endswith(ending) and len(word) > len(ending) + 3:
-            return word[:-len(ending)]
+    doc = NLP(word)
 
-    return word
+    if len(doc) > 0:
+        lemma = doc[0].lemma_.lower().strip()
+
+        if lemma:
+            return lemma
+
+    return word.lower()
 
 
 def find_vocab(text: str, max_items: int = 5):
-    lower = text.lower()
     found = []
+    lower = text.lower()
 
     # 1. 先匹配完整词组
     for key in sorted(VOCAB.keys(), key=len, reverse=True):
         if " " in key and key.lower() in lower:
             found.append((key, VOCAB[key]))
 
-    # 2. 再匹配单词 + 简单词形还原
-    words = re.findall(r"\b[a-zA-ZÀ-ÿ]+\b", lower)
+    # 2. 用 spaCy 做词形还原
+    doc = NLP(text)
 
-    for w in words:
-        norm = normalize_dutch_word(w)
+    for token in doc:
+        word = token.text.lower().strip(".,!?;:()[]{}\"'“”‘’")
+        lemma = token.lemma_.lower().strip()
+
+        if not word:
+            continue
 
         for key, value in VOCAB.items():
-            key_norm = normalize_dutch_word(key)
+            if " " in key:
+                continue
 
-            if w == key.lower() or norm == key_norm:
+            key_lemma = normalize_dutch_word(key)
+
+            if word == key.lower() or lemma == key_lemma:
                 found.append((key, value))
 
-    # 去重
+    # 3. 去重
     unique = []
     seen = set()
+
     for k, v in found:
         if k not in seen:
             unique.append((k, v))
             seen.add(k)
 
     return unique[:max_items]
-
 
 def make_ass(folder: Path, segments):
     ass_path = folder / "subtitle_vocab.ass"
