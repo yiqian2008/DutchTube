@@ -1,0 +1,4 @@
+[0.24-8.20] Een assistent drogist is een vervanger van de drogist en die assistent drogist die mag wel adviezen geven.
+[8.20-24.96] Die assistent drogist die mag een heel eind, die mag heel veel, die mag onder toezicht van die drogist praten met die klant, adviezen geven, zowel productgericht als klantgericht.
+[24.96-43.64] De assistent drogist die mag niet de klant verwijzen naar de arts, want er kunnen natuurlijk situaties zijn dat er uit het verhaal blijkt dat de aandoening erger is of erger is geworden en dan moet de drogist de klant verwijzen naar de arts.
+[44.30-49.62] Dit mag een assistent drogist niet doen, dat is alleen maar voorbehouden aan de drogist.

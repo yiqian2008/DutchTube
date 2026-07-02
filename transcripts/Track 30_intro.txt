@@ -1,0 +1,19 @@
+[0.00-1.86] Een gesprek met een stewardess.
+[2.56-6.96] U gaat luisteren naar een gesprek tussen Gida de Leeuw en Angelique Nolte.
+[8.10-10.68] Gida werkt als stewardess bij de KLM.
+[11.68-14.94] De KLM is de Nationale Luchtvaartmaatschappij van Nederland.
+[16.34-19.76] Een stewardess is iemand die de passagiers in een vliegtuig verzorgt.
+[21.10-25.32] Zij brengt eten en drinken rond en zorgt voor de veiligheid van de passagiers.
+[26.48-28.82] Op het plaatje ziet u een stewardess aan het werk.
+[30.32-32.54] Angelique werkt als secretaresse bij een bank.
+[33.66-36.16] Ze wil misschien de opleiding voor stewardess gaan doen.
+[37.36-39.82] U hoort nu eerst het begin van het gesprek.
+[40.94-42.60] Hierbij is nog geen opgave.
+[44.08-47.84] Hallo, ik ben Gida de Leeuw. Ik werk al 16 jaar als stewardess bij de KLM.
+[48.76-52.10] Ik ben Angelique Nolte. Ik werk nu als secretaresse.
+[52.64-56.74] Maar ik vind mijn werk saai. Ik wil misschien wel de opleiding voor stewardess gaan doen.
+[57.42-59.08] Ik heb hier nog wel wat vragen over.
+[59.08-61.42] Mag ik jou wat vragen hierover stellen?
+[62.28-64.02] Natuurlijk, stel je vragen maar.
+[65.18-66.70] Dan gaat de toets nu verder.
+[68.04-70.92] Lees eerst de volgende opgave goed door.

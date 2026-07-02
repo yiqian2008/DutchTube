@@ -1,0 +1,132 @@
+﻿[Script Info]
+ScriptType: v4.00+
+ScaledBorderAndShadow: yes
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,3,1,2,50,50,95,1
+Style: Vocab,Arial,31,&H0000FFFF,&H000000FF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,2,1,2,50,50,35,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.80,0:00:12.80,Main,,0,0,0,,Hoi, met Nage, dit is onze eerste video\\Nvoor het examen luisteren bij één.
+Dialogue: 0,0:00:12.80,0:00:16.80,Main,,0,0,0,,Ik probeer vandaag mijn beste doen om\\Njullie te helpen.
+Dialogue: 0,0:00:16.80,0:00:23.60,Main,,0,0,0,,In deze video schrijf ik de belangrijkste\\Nmomenten uit als jullie later wat
+Dialogue: 0,0:00:23.60,0:00:24.60,Main,,0,0,0,,hoor ik dat graag.
+Dialogue: 0,0:00:24.60,0:00:29.60,Main,,0,0,0,,Je krijgt eerste instructies, maar die wil\\Nik niet begandelen.
+Dialogue: 0,0:00:29.60,0:00:31.60,Main,,0,0,0,,Ze zijn best wel duidelijk.
+Dialogue: 0,0:00:31.60,0:00:32.60,Main,,0,0,0,,Succes!
+Dialogue: 0,0:00:32.60,0:00:35.60,Main,,0,0,0,,Wat moet je in mijn opleiding allemaal\\Nleren?
+Dialogue: 0,0:00:35.60,0:00:40.60,Main,,0,0,0,,Nou, je hebt te maken dat je alle type\\Ntreinen moet kennen.
+Dialogue: 0,0:00:40.60,0:00:45.60,Main,,0,0,0,,Dat zijn er 7 in Nederland, 7\\Nverschillende treintiepes.
+Dialogue: 1,0:00:40.60,0:00:45.60,Vocab,,0,0,0,,verschil → difference
+Dialogue: 0,0:00:45.60,0:00:49.60,Main,,0,0,0,,Je hebt dopografie nodig.
+Dialogue: 0,0:00:49.60,0:00:56.60,Main,,0,0,0,,Nou, je heel Nederland heeft ongeveer 465\\Nstations.
+Dialogue: 0,0:00:57.60,0:01:00.60,Main,,0,0,0,,En die lege allemaal op een bepaalde\\Nroute.
+Dialogue: 0,0:01:00.60,0:01:04.60,Main,,0,0,0,,En dit is wel de bedoeling dat jij een\\Nbeetje weet waar al die stations liggen.
+Dialogue: 0,0:01:04.60,0:01:09.60,Main,,0,0,0,,Je krijgt heel veel keuzes, maar het\\Nmeeste leer je bij je mentor op de trein.
+Dialogue: 1,0:01:04.60,0:01:09.60,Vocab,,0,0,0,,keuze → choice
+Dialogue: 0,0:01:09.60,0:01:13.60,Main,,0,0,0,,Nou, dan lop je mee, je leert de kaart zo\\Nwat te kennen.
+Dialogue: 0,0:01:13.60,0:01:19.60,Main,,0,0,0,,Je leert de omroeberichten, je leert de\\Nhandelen in moeilijke situaties.
+Dialogue: 0,0:01:20.60,0:01:25.60,Main,,0,0,0,,Bevoer bijvoorbeeld als er iemand tussen\\Nde duur komt dat je het eerste betenig in
+Dialogue: 0,0:01:25.60,0:01:35.60,Main,,0,0,0,,Dit je treinen niet of je niet van de\\Nplaat gaat, zodat de schade van een
+Dialogue: 0,0:01:36.60,0:01:39.60,Main,,0,0,0,,En dan heb je al een hele hoop ervaring.
+Dialogue: 0,0:01:39.60,0:01:42.60,Main,,0,0,0,,En dan kun je die trein op.
+Dialogue: 0,0:01:44.60,0:01:48.60,Main,,0,0,0,,Je krijgt heel veel keuzes, maar het\\Nmeeste leert je bij je mentor op de trein.
+Dialogue: 1,0:01:44.60,0:01:48.60,Vocab,,0,0,0,,keuze → choice
+Dialogue: 0,0:01:48.60,0:01:52.60,Main,,0,0,0,,Wat heb je als kondicteur allemaal bij je?
+Dialogue: 0,0:01:52.60,0:01:57.60,Main,,0,0,0,,Onze standaard, uitrusting, bestaat\\Nbijvoorbeeld een portafone.
+Dialogue: 0,0:01:57.60,0:02:00.60,Main,,0,0,0,,Een MCL en een MCL is een kaartlezer.
+Dialogue: 0,0:02:00.60,0:02:02.60,Main,,0,0,0,,Vroeger werden kaartjes geknipt.
+Dialogue: 0,0:02:02.60,0:02:07.60,Main,,0,0,0,,Die geworden hebben een apparaatje waar\\Nwij de over chipkaart kunnen checken.
+Dialogue: 0,0:02:07.60,0:02:11.60,Main,,0,0,0,,En dan kunnen we een kastje voor de kastje\\Nvoor de kastje.
+Dialogue: 0,0:02:11.60,0:02:15.60,Main,,0,0,0,,En dan kunnen we een kastje voor de kastje\\Nvoor de kastje.
+Dialogue: 0,0:02:15.60,0:02:18.60,Main,,0,0,0,,En dan kunnen we een kastje voor de over\\Nchipkaart kunnen checken.
+Dialogue: 0,0:02:18.60,0:02:21.60,Main,,0,0,0,,En dan kunnen we op zien of mensen\\Ningecheck zijn.
+Dialogue: 0,0:02:21.60,0:02:24.60,Main,,0,0,0,,We kunnen zien hoe verzalde we.
+Dialogue: 0,0:02:24.60,0:02:27.60,Main,,0,0,0,,We kunnen zien over het al een heel langer\\Nvaste klantjes.
+Dialogue: 0,0:02:27.60,0:02:30.60,Main,,0,0,0,,Meerdere regerevers hebben wij ook niet\\Nvan de klanten.
+Dialogue: 0,0:02:30.60,0:02:33.60,Main,,0,0,0,,En dan hoever we even onze function niet\\Nhebben.
+Dialogue: 0,0:02:33.60,0:02:36.60,Main,,0,0,0,,Dan hebben we een boekje.
+Dialogue: 0,0:02:36.60,0:02:40.60,Main,,0,0,0,,Een boekje dat houdt indagst aan zitten de\\Nplaatsbewijzen in.
+Dialogue: 0,0:02:40.60,0:02:44.60,Main,,0,0,0,,Dus als schijzen er geen kaartje hebben,\\Nkunnen wij dus een nieuwe kaartjes
+Dialogue: 0,0:02:44.60,0:02:47.60,Main,,0,0,0,,Dus als je geen kaartje hebt schrijven wij\\Ndat uit.
+Dialogue: 0,0:02:47.60,0:02:52.60,Main,,0,0,0,,Dan moeten we dan ook weer in de voeren in\\Nonze MCL.
+Dialogue: 0,0:02:52.60,0:03:01.60,Main,,0,0,0,,We kunnen zien hoe verzalde we een heel\\Nlanger vaste klantjes.
+Dialogue: 0,0:03:01.60,0:03:07.60,Main,,0,0,0,,Heb je ook tips voor het werken op de\\Ntrein?
+Dialogue: 0,0:03:07.60,0:03:11.60,Main,,0,0,0,,Ik heb wel enkele tips door mijn jaren\\Nlanger ervaring.
+Dialogue: 0,0:03:11.60,0:03:16.60,Main,,0,0,0,,Is de valkeld van heel veel begin in de\\Nconducteurs of conductrices
+Dialogue: 0,0:03:16.60,0:03:20.60,Main,,0,0,0,,dat je nooit voor over deel moet hebben.
+Dialogue: 0,0:03:20.60,0:03:23.60,Main,,0,0,0,,Ik heb het zelf mee gezien.
+Dialogue: 0,0:03:23.60,0:03:25.60,Main,,0,0,0,,Ik heb het zelf mee gezien.
+Dialogue: 0,0:03:25.60,0:03:28.60,Main,,0,0,0,,Ik heb het zelf mee gezien.
+Dialogue: 0,0:03:28.60,0:03:31.60,Main,,0,0,0,,Ik heb het zelf mee gezien.
+Dialogue: 0,0:03:31.60,0:03:36.60,Main,,0,0,0,,Ik ben in de eerste klas en dan zat in de\\Nzwerven.
+Dialogue: 0,0:03:36.60,0:03:41.60,Main,,0,0,0,,Met de achtertasjes van de albathein om de\\Nvoeten heen.
+Dialogue: 0,0:03:41.60,0:03:45.60,Main,,0,0,0,,En ik dago je die heeft geen kaartje.
+Dialogue: 0,0:03:45.60,0:03:50.60,Main,,0,0,0,,Maar tot mijn grote verbazing had hij een\\Novee chipkaart.
+Dialogue: 0,0:03:50.60,0:03:53.60,Main,,0,0,0,,Hier is de klas uit zijn jas.
+Dialogue: 0,0:03:54.60,0:04:00.60,Main,,0,0,0,,Ik was dus eigenlijk al aan denken die\\Nheeft geen kaartje.
+Dialogue: 0,0:04:00.60,0:04:02.60,Main,,0,0,0,,Maar daarvoor ooit heel klopt in het.
+Dialogue: 0,0:04:02.60,0:04:05.60,Main,,0,0,0,,Dus je moet altijd onbevangen iedereen\\Nbenaderen.
+Dialogue: 0,0:04:05.60,0:04:09.60,Main,,0,0,0,,En op een rustige manier.
+Dialogue: 0,0:04:15.60,0:04:19.60,Main,,0,0,0,,Dus je moet altijd onbevangen iedereen\\Nbenaderen.
+Dialogue: 0,0:04:24.60,0:04:32.60,Main,,0,0,0,,Hoe reageren reizen gehoord als je een\\NRG's mee kan helpen?
+Dialogue: 0,0:04:32.60,0:04:35.60,Main,,0,0,0,,De meeste zijn heel blij.
+Dialogue: 0,0:04:35.60,0:04:40.60,Main,,0,0,0,,Kijk de jongeren generatie die hebben\\Nallemaal de beskijking van hun mobiele
+Dialogue: 0,0:04:40.60,0:04:42.60,Main,,0,0,0,,met Ernst Rijsplanner.
+Dialogue: 0,0:04:42.60,0:04:45.60,Main,,0,0,0,,Die kunnen zelf voor de nodige informatie\\Nzorgen.
+Dialogue: 0,0:04:45.60,0:04:50.60,Main,,0,0,0,,Maar heel veel ouderen mensen die van het\\Nheel fijn zijn ook wel...
+Dialogue: 0,0:04:51.60,0:04:54.60,Main,,0,0,0,,...onzeker als ze met de trein reizen.
+Dialogue: 0,0:04:54.60,0:04:58.60,Main,,0,0,0,,Veral omdat het vaak me 1 of 2-kepe jaren\\Nis misschien.
+Dialogue: 0,0:04:58.60,0:05:03.60,Main,,0,0,0,,Die zijn heel blij als wij dan vragen van\\Nwaar moet u het doen?
+Dialogue: 0,0:05:03.60,0:05:05.60,Main,,0,0,0,,De Amsterdam is dit de goede trein.
+Dialogue: 0,0:05:05.60,0:05:07.60,Main,,0,0,0,,Ja, dit is de goede trein.
+Dialogue: 0,0:05:07.60,0:05:08.60,Main,,0,0,0,,Mogen wij daar instappen?
+Dialogue: 0,0:05:08.60,0:05:10.60,Main,,0,0,0,,Ja, dan mag je instappen.
+Dialogue: 0,0:05:10.60,0:05:13.60,Main,,0,0,0,,Wogen we ook omgeroepen, wanneer we in\\NAmsterdam zijn?
+Dialogue: 0,0:05:13.60,0:05:15.60,Main,,0,0,0,,Ik zeg ja, dat wordt ook nog omgeroepen.
+Dialogue: 0,0:05:15.60,0:05:18.60,Main,,0,0,0,,Dus die mensen die hebben wat extra\\Naandacht nodig...
+Dialogue: 0,0:05:18.60,0:05:21.60,Main,,0,0,0,,...dus die geven je ook extra aandacht.
+Dialogue: 0,0:05:28.60,0:05:31.60,Main,,0,0,0,,Dus die mensen die hebben wat extra\\Naandacht nodig...
+Dialogue: 0,0:05:31.60,0:05:34.60,Main,,0,0,0,,...dus die geven je ook extra aandacht.
+Dialogue: 0,0:05:34.60,0:05:37.60,Main,,0,0,0,,Zijnen dagen dat conducteur het extra druk\\Nhebben?
+Dialogue: 0,0:05:37.60,0:05:39.60,Main,,0,0,0,,Ja, die zijn al zeker.
+Dialogue: 0,0:05:39.60,0:05:43.60,Main,,0,0,0,,Wij en Nijmegen hebben alle keer te maken\\Nmet de vierdaagse.
+Dialogue: 0,0:05:43.60,0:05:47.60,Main,,0,0,0,,Nou, de vierdaagse, dat is het grootste\\Nbuiten evenement van Nederland.
+Dialogue: 0,0:05:47.60,0:05:51.60,Main,,0,0,0,,In een week tijd komen daar bijna 4\\Nmiljoen mensen...
+Dialogue: 0,0:05:51.60,0:05:55.60,Main,,0,0,0,,...in Nijmegen die bijna allemaal met het\\Nopenbaar vervangten...
+Dialogue: 0,0:05:55.60,0:05:59.60,Main,,0,0,0,,...en de mensen die er nu in de vervangten\\Nvan de mensen...
+Dialogue: 0,0:05:59.60,0:06:02.60,Main,,0,0,0,,...en de mensen die er nu in de vervangten\\Nvan de mensen...
+Dialogue: 0,0:06:02.60,0:06:05.60,Main,,0,0,0,,...en de mensen die bijna allemaal met het\\Nopenbaar vervangten komen...
+Dialogue: 0,0:06:05.60,0:06:07.60,Main,,0,0,0,,...met de treindus.
+Dialogue: 0,0:06:07.60,0:06:11.60,Main,,0,0,0,,En ja, dat is zijn niet de leukste\\Nmomenten om te werken.
+Dialogue: 0,0:06:11.60,0:06:16.60,Main,,0,0,0,,Maar het erechte, iedere conducteur in\\NNederland zal dat beaam...
+Dialogue: 0,0:06:16.60,0:06:18.60,Main,,0,0,0,,...coningsdag.
+Dialogue: 0,0:06:18.60,0:06:24.60,Main,,0,0,0,,Dat is echt een dag waar alke jaar miljoen\\Nreizigers gebruik...
+Dialogue: 0,0:06:24.60,0:06:29.60,Main,,0,0,0,,...van het openbaar vervangten, maar ook\\Nheel veel bermiele in het rein.
+Dialogue: 0,0:06:29.60,0:06:34.60,Main,,0,0,0,,En dat is heel jammer, want koningsdag\\Nmoet eigenlijk een feestdag zijn.
+Dialogue: 0,0:06:40.60,0:06:45.60,Main,,0,0,0,,En ja, dat is zijn niet de leukste\\Nmomenten om te werken.
+Dialogue: 0,0:06:46.60,0:06:51.60,Main,,0,0,0,,Wie kan ik om hulp vragen als ze\\Nprobleemen in de trein zijn?
+Dialogue: 0,0:06:51.60,0:06:57.60,Main,,0,0,0,,We zijn nooit alleen op de trein, want op\\Nbijna ieder middelgroot en grootste zon...
+Dialogue: 0,0:06:57.60,0:07:02.60,Main,,0,0,0,,...happen wij de beschikking over\\Nveiligheid en serviceteams.
+Dialogue: 1,0:06:57.60,0:07:02.60,Vocab,,0,0,0,,veiligheid → safety
+Dialogue: 0,0:07:02.60,0:07:06.60,Main,,0,0,0,,Dat zijn groepen, mannen, vrouwen...
+Dialogue: 0,0:07:06.60,0:07:11.60,Main,,0,0,0,,...en we zijn niet alleen op de trein,\\Nmaar we zijn niet alleen op de trein...
+Dialogue: 0,0:07:11.60,0:07:15.60,Main,,0,0,0,,...dat zijn groepen, mannen, vrouwen...
+Dialogue: 0,0:07:15.60,0:07:19.60,Main,,0,0,0,,...die lijken eigenlijk qua klering\\Nmisschien een beetje op de politie...
+Dialogue: 0,0:07:19.60,0:07:21.60,Main,,0,0,0,,...om dat ze ook heel van kleur zijn.
+Dialogue: 0,0:07:21.60,0:07:24.60,Main,,0,0,0,,En die hebben we bevoegd heden die wij\\Nniet hebben.
+Dialogue: 0,0:07:24.60,0:07:27.60,Main,,0,0,0,,Dat is bijvoorbeeld een warpenstok en een\\Nhandboeje.
+Dialogue: 0,0:07:27.60,0:07:33.60,Main,,0,0,0,,Nou, als wij in de trein probleemen\\Nhebben, kunnen wij die opbellen.
+Dialogue: 0,0:07:33.60,0:07:38.60,Main,,0,0,0,,En dan vragen wij als je stensie met de\\Ntrein en de geven we door zo'n laat komen
+Dialogue: 0,0:07:38.60,0:07:40.60,Main,,0,0,0,,...utraagt bijvoorbeeld binnen.
+Dialogue: 0,0:07:40.60,0:07:44.60,Main,,0,0,0,,En dan staan we hem naar op het proon om\\Nons te assisteren.
+Dialogue: 0,0:07:44.60,0:07:48.60,Main,,0,0,0,,Dan is het ook nog fijn dat we in\\NAmsterdam, Rotterdam, Den Hagen...
+Dialogue: 0,0:07:48.60,0:07:52.60,Main,,0,0,0,,...utraagt, is er ook altijd politie op de\\Nsessions.
+Dialogue: 0,0:07:52.60,0:07:57.60,Main,,0,0,0,,Dus als wij probleemen hebben, kunnen we\\Nheel snel hun...
+Dialogue: 0,0:07:57.60,0:08:01.60,Main,,0,0,0,,...heden hulp troepen in roepen, zeg maar.
+Dialogue: 0,0:08:11.60,0:08:16.60,Main,,0,0,0,,Nou, als wij in de trein probleemen\\Nhebben, kunnen wij die opbellen.
+Dialogue: 0,0:08:16.60,0:08:19.60,Main,,0,0,0,,En dan vragen wij als je stensie met de\\Ntrein.
